@@ -1,0 +1,116 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+background: black;
+}
+#mainnav{
+    display:flex;
+    align-items: center;
+    padding: 10px 10px;
+    justify-content: center;
+}
+.navside{
+    list-style: none;
+
+
+}
+.navtake{
+    text-decoration: none;
+    margin-right: 20px;
+    color: white;
+
+
+
+}
+.all{
+    display: flex;
+    text-align: center;
+    color: white;
+}
+.icons{
+    display: flex;
+    margin-left: 200px;
+}
+.x{
+    color: white;
+}
+.facebook{
+    color:white;
+}
+.insta{
+    color: white;
+}
+.linkedin{
+    color: white;
+}
+.pag{
+    margin-right: 200px;
+    color: white;
+}
+.main{
+    color: white;
+    padding: 10px 10px;
+    margin: 10px;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 62px;
+}
+.description{
+    color: white;
+    margin: 10px;
+    padding: 10px 10px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: lighter;
+}
+.button{
+    padding: 10px 10px;
+    margin: 10px;
+    align-items: center;
+    text-align: center;
+}
+.btn1{
+    width: 210px;
+    height: 50px;
+    margin: 10px;
+    border-radius: 30px;
+    padding: 10px;
+    color: white;
+    font-weight: bolder;
+    background: seagreen;
+    border: none;
+    font-size: 14px;
+}
+.btn2{
+    width: 210px;
+    height: 50px;
+    margin: 10px;
+    border-radius: 30px;
+    padding: 10px;
+    color: white;
+    font-weight: bolder;
+    background: black;
+    border: 2px white solid;
+    font-size: 14px;
+}
+.btn1:hover{
+    cursor: pointer;
+
+}
+.btn2:hover{
+    cursor: pointer;
+
+
+}
+img{
+    padding: 10px 10px;
+    margin-right: 2000px;
+    margin-left: 600px;
+    justify-content: center;
+    height: 50%;
+    border-radius: 50px;
+
+}

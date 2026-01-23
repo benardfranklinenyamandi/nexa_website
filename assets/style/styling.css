@@ -14,6 +14,9 @@ background: black;
 }
 .navside{
     list-style: none;
+    justify-content: center;
+    display: flex;
+    padding: 15px 15px;
 
 
 }
@@ -84,6 +87,11 @@ background: black;
     border: none;
     font-size: 14px;
 }
+.btn1:hover{
+    background: lightgreen;
+    color:black;
+
+}
 .btn2{
     width: 210px;
     height: 50px;
@@ -102,9 +110,12 @@ background: black;
 }
 .btn2:hover{
     cursor: pointer;
+    background: seagreen;
+    color: black;
 
 
 }
+
 img{
     padding: 10px 10px;
     margin-right: 2000px;
@@ -114,3 +125,17 @@ img{
     border-radius: 50px;
 
 }
+.drop{
+align-items: center;
+    justify-content: center;
+}
+.opt{
+    align-items: center;
+    justify-content: center;
+}
+#selectt{
+    background: black;
+    color: white;
+    border: none;
+}
+
